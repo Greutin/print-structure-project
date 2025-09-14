@@ -92,18 +92,35 @@ java -jar build/libs/<your-artifact-name>.jar ./myproject
 Output:
 
 ```
-Project structure: /home/user/myproject
+Project structure: ...\print-structure-project\.
 
-└── src
-    ├── main
-    │   ├── java
-    │   └── resources
-    └── test
++-- .
+    |-- gradle
+    |   +-- wrapper
+    |       +-- gradle-wrapper.properties
+    |-- src
+    |   |-- main
+    |   |   |-- java
+    |   |   |   +-- com
+    |   |   |       +-- dbakanov
+    |   |   |           +-- Main.java
+    |   |   +-- resources
+    |   +-- test
+    |       |-- java
+    |       +-- resources
+    |-- .gitignore
+    |-- README.md
+    |-- build.gradle.kts
+    |-- customignore
+    |-- gradlew
+    |-- gradlew.bat
+    +-- settings.gradle.kts
 
 Statistics:
-Folders: 4
-Files: 12
-Total: 16
+Folders: 12
+Files: 9
+Total: 21
+
 ```
 
 ### Limit depth
@@ -163,19 +180,31 @@ java -jar tree-printer.jar --ignore-file=.treeignore --max-depth=3
 
 ### Output Example
 ```
-Project structure: /home/user/project
+Project structure: ...\print-structure-project\.
 
-└── src
-    ├── main
-    │   ├── java
-    │   └── resources
-    └── test
-        └── java
++-- .
+    |-- gradle
+    |   +-- wrapper
+    |       +-- gradle-wrapper.properties
+    |-- src
+    |   +-- main
+    |       |-- java
+    |       |   +-- com
+    |       |       +-- dbakanov
+    |       |           +-- Main.java
+    |       +-- resources
+    |-- .gitignore
+    |-- build.gradle.kts
+    |-- customignore
+    |-- gradlew
+    |-- gradlew.bat
+    +-- settings.gradle.kts
 
 Statistics:
-Folders: 5
-Files: 15
-Total: 20
+Folders: 9
+Files: 8
+Total: 17
+
 ```
 In this example, the `bin/`, `test/` directories, `.log`, `.tmp` files, and `README.md`, `config.ini` files were excluded based on the rules in `.treeignore`.
 
